@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# SQLite DB
+/data/
+
+# 認証情報（コミット禁止）
+secrets.json
